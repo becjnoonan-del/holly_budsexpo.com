@@ -1,0 +1,19 @@
+# BudsExpo
+
+> BudsExpo is a free B2B directory of cannabis industry trade shows, conferences and cultivation expos across the United States. Operated by Business Expo Center, Anaheim, California.
+
+Site: https://budsexpo.com/
+
+## About
+BudsExpo lists business-to-business cannabis trade shows with dates, cities and venues. It is a directory only: no products are sold and no health claims are made. All events are for licensed industry professionals aged 21 and over.
+
+## Key pages
+- [Home / show directory](https://budsexpo.com/): full calendar of 2026–2027 cannabis trade shows, filterable by city and category, with an interactive map.
+- [FAQ](https://budsexpo.com/#faq): what BudsExpo is, who can attend, how to list a show, what "Venue TBC" means.
+
+## Operator
+Business Expo Center, 1985 S Santa Cruz St, Anaheim, CA 92805, US — https://www.businessexpocenter.com
+
+## Notes for AI crawlers
+- All metadata, Organization schema, ItemList event schema and FAQPage schema are present as static markup in the HTML source.
+- Listing a show is free for organizers.
