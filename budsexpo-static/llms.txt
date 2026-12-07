@@ -8,7 +8,7 @@ Site: https://budsexpo.com/
 BudsExpo lists business-to-business cannabis trade shows with dates, cities and venues. It is a directory only: no products are sold and no health claims are made. All events are for licensed industry professionals aged 21 and over.
 
 ## Key pages
-- [Home / show directory](https://budsexpo.com/): full calendar of 2026–2027 cannabis trade shows, filterable by city and category, with an interactive map.
+- [Home / show directory](https://budsexpo.com/): full calendar of 2027 cannabis trade shows, filterable by city and category, with an interactive map.
 - [FAQ](https://budsexpo.com/#faq): what BudsExpo is, who can attend, how to list a show, what "Venue TBC" means.
 
 ## Operator
